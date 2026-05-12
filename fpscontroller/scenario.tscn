@@ -1,0 +1,82 @@
+[gd_scene load_steps=11 format=3 uid="uid://bm8loaif7d53y"]
+
+[ext_resource type="Texture2D" uid="uid://c4tjpt4kv8wh0" path="res://fpscontroller/kenney-orange-checkerboard-cc0.png" id="1_35xea"]
+[ext_resource type="PackedScene" uid="uid://bw106xwfxq503" path="res://fpscontroller/FPSController.tscn" id="1_etdkf"]
+[ext_resource type="PackedScene" uid="uid://bak8ltrhbmlv5" path="res://fpscontroller/CSGStairMaker3D.tscn" id="2_82ufi"]
+[ext_resource type="Texture2D" uid="uid://31nbji3gigct" path="res://fpscontroller/kenney-dark-grey-checkerboard.png" id="2_86xo6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_86xo6"]
+albedo_texture = ExtResource("1_35xea")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4pcq2"]
+albedo_texture = ExtResource("2_86xo6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dy28"]
+albedo_texture = ExtResource("1_35xea")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sf4p2"]
+albedo_texture = ExtResource("1_35xea")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yh1sf"]
+albedo_texture = ExtResource("1_35xea")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_32d1u"]
+albedo_texture = ExtResource("1_35xea")
+
+[node name="Node3D" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0121019, 0)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.81641, -0.494809, -4.00989)
+material_override = SubResource("StandardMaterial3D_86xo6")
+use_collision = true
+size = Vector3(41.168, 1, 63.2371)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.152503, 0.988303, 0, -0.988303, 0.152503, 0, 4.15139, 0)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="."]
+transform = Transform3D(-0.05617, 0.998421, 0, -0.998421, -0.05617, 0, 0, 0, 1, -25.9606, 13.9287, -4.3691)
+material_override = SubResource("StandardMaterial3D_4pcq2")
+use_collision = true
+size = Vector3(41.168, 1, 63.2371)
+
+[node name="CSGStairMaker3D" parent="." instance=ExtResource("2_82ufi")]
+transform = Transform3D(-0.99977, 0, -0.0214489, 0, 1, 0, 0.0214489, 0, -0.99977, -11.2961, 0.746175, -11.3841)
+material_override = SubResource("StandardMaterial3D_3dy28")
+use_collision = true
+size = Vector3(3.06496, 1.66029, 3.97168)
+
+[node name="CharacterBody3D" parent="." instance=ExtResource("1_etdkf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7026, 1.00064, -10.3277)
+
+[node name="CSGStairMaker3D2" parent="." instance=ExtResource("2_82ufi")]
+transform = Transform3D(-0.999219, 0, -0.0395039, 0, 1, 0, 0.0395039, 0, -0.999219, -13.5724, 0.628726, 1.63947)
+use_collision = true
+size = Vector3(4.69153, 1.24707, 7.56006)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="."]
+transform = Transform3D(0.999946, 0.0103845, 0, -0.0103845, 0.999946, 0, 0, 0, 1, -0.934126, 3.05375, 9.0819)
+size = Vector3(7.43655, 1.48145, 1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.788066, 0.602868, 9.057)
+size = Vector3(7.19873, 1.37317, 1)
+
+[node name="CSGStairMaker3D3" parent="." instance=ExtResource("2_82ufi")]
+transform = Transform3D(-0.999626, 0, -0.0273638, 0, 1, 0, 0.0273638, 0, -0.999626, -14.2762, 2.24439, -11.3299)
+material_override = SubResource("StandardMaterial3D_sf4p2")
+use_collision = true
+size = Vector3(3.06496, 2.30997, 3.97168)
+
+[node name="CSGStairMaker3D4" parent="." instance=ExtResource("2_82ufi")]
+transform = Transform3D(-0.999626, 0, -0.0273638, 0, 1, 0, 0.0273638, 0, -0.999626, -16.6645, 3.80941, -11.3299)
+material_override = SubResource("StandardMaterial3D_yh1sf")
+use_collision = true
+size = Vector3(3.06496, 1.87271, 3.97168)
+
+[node name="CSGStairMaker3D5" parent="." instance=ExtResource("2_82ufi")]
+transform = Transform3D(-0.999626, 0, -0.0273638, 0, 1, 0, 0.0273638, 0, -0.999626, -19.0853, 5.11967, -11.3299)
+material_override = SubResource("StandardMaterial3D_32d1u")
+use_collision = true
+size = Vector3(3.06496, 2.37735, 3.97168)
